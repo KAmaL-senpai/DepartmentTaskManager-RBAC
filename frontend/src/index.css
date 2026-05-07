@@ -1,0 +1,80 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #f4f6f8;
+  color: #1a1a2e;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 14px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: opacity 0.2s;
+}
+button:hover {
+  opacity: 0.85;
+}
+button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+input,
+select {
+  padding: 8px 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  width: 100%;
+}
+
+.error-msg {
+  background: #ffe5e5;
+  color: #c0392b;
+  padding: 10px 14px;
+  border-radius: 6px;
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.badge.org_admin {
+  background: #d5f5e3;
+  color: #1e8449;
+}
+.badge.dept_head {
+  background: #d6eaf8;
+  color: #1a5276;
+}
+.badge.member {
+  background: #f5eef8;
+  color: #7d3c98;
+}
+.badge.todo {
+  background: #fef9e7;
+  color: #9a7d0a;
+}
+.badge.in_progress {
+  background: #eaf2ff;
+  color: #1a5276;
+}
+.badge.completed {
+  background: #eafaf1;
+  color: #1e8449;
+}
